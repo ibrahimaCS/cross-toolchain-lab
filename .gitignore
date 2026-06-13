@@ -1,0 +1,20 @@
+# ----- Artefacts of build -----
+build/
+*.o
+*.a
+*.so
+*.exe
+
+# ----- Editors -----
+.vscode/
+.idea/
+*.swp
+*~
+
+# ----- macOS / Linux -----
+.DS_Store
+*.log
+
+# ----- Optionnal : core dumps -----
+core
+core.*
